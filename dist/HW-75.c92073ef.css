@@ -1,0 +1,36 @@
+.touls-list {
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  display: flex;
+}
+
+.touls-item {
+  border: 2px solid #000;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+.toul-id {
+  text-align: end;
+  font-family: Bebas Neue, sans-serif;
+  font-size: 24px;
+}
+
+.toul-name {
+  text-align: center;
+  font-family: Bebas Neue, sans-serif;
+  font-size: 34px;
+}
+
+.toul-price {
+  color: #e7b023;
+  text-align: center;
+  font-family: Playwrite US Modern, cursive;
+  font-size: 14px;
+}
+
+.toul-description {
+  font-family: Inter, sans-serif;
+}
+/*# sourceMappingURL=HW-75.c92073ef.css.map */
